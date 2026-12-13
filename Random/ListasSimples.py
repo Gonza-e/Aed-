@@ -111,15 +111,12 @@ def consec(A:ListaSimple,cont:int,d1,d2:int) -> bool:
         
 #De aca en adelante son solamente los bucles para poder probar las cargas y eliminaciones
 #Podes reemplazar cargaEncolada por Ordenada o Apilada
-
 lista = ListaSimple()
-lista.cargaEncolada2(4)
-lista.cargaEncolada2(5)
-lista.cargaEncolada2(5)
-lista.cargaEncolada2(5)
-lista.cargaEncolada2(5)
-lista.cargaEncolada2(6)
-lista.mostrarNodo()
+
+for i in range(10):
+    numero = int(input("Ingrese un valor: \n"))
+    lista.cargaEncolada2(numero)
+
 
 print(f"Longitud de la lista: {long(lista.prim)}")
 
