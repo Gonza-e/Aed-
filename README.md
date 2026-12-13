@@ -14,6 +14,6 @@
 
 [Simulador de listas](https://gonza-e.github.io/Simulador-de-Listas/) (Haga click)
 
-## En la sección de random hay funciones recursivas, procedimientos con listas enlazadas ya sea con pseudocódigo o python y alguna que otra prueba.
+### En la sección de random hay funciones recursivas, procedimientos con listas enlazadas ya sea con pseudocódigo o python y alguna que otra prueba.
 
 [Ejercicios random](Random)
