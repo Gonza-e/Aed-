@@ -1,3 +1,7 @@
+## Si estás acá para preparar el final te dejo el enlace directo al indice con las consignas y sus respectivas resoluciones
+
+[Indice para finales](FinalesResueltos/IMPORTANTE.md)
+
 Los modelos de parciales resueltos pueden tener uno que otro error o pueden ser resueltos de una forma mas optimizada, por lo tanto usenlos para tener una idea de como se
 usan las diferentes estructuras de datos:
 
