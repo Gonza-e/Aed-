@@ -95,4 +95,27 @@ Accion ListasDobles es
 	FinProceso
 FinAccion
 
-			
+
+	p:= prim 
+	Mientras (p<>nil) y (*q.dato > *p.dato) hacer  
+		p:= *p.prox 
+	FM 
+	Si (prim = p) entonces  
+		*q.prox:= p 
+		*q.ant:= nil  
+		*p.ant:= q 
+		prim:= q 
+	Sino 
+		Si (p = nil) entonces
+			*ult.prox:= q 
+			*q.ant:= ult 
+			*q.prox:= nil 
+			ult:= q 
+		Sino 
+			*(*p.ant).prox:= q 
+			*q.prox:= p 
+			*q.ant:= *p.ant 
+			*p.ant:= q
+		FinSi
+	FinSi
+FinSi
