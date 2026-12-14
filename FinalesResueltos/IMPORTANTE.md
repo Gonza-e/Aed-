@@ -187,8 +187,12 @@ _Envíos (secuencia) y multas (secuencia, archivo indexado y menú)._
 ### Final 2026 D
 _Batalla naval, conversión de secuencia a enteros y recursión._
 
-_Consigna no incluida en la carpeta `Consignas`._
-
+- [Consigna Final 2026 D](Consignas/Final2026D.jpeg)
 - [Resolucion ejercicio 1 (batalla naval, incompleto)](<Final2026D_EJ1(incompleto).go>)
 - [Resolucion ejercicio 2 (secuencia a enteros)](Final2026D_EJ2.go)
 - [Resolucion ejercicio 3 (recursión)](Final2026D_EJ3.go)
+
+### Modelo 1 - modelo mandado al grupo 
+
+- [Consigna 1](Consignas/Modelo1-Grupo.jpeg)
+- [Resolucion ejercicio 1 (contraseñas)](Modelo1.go)
