@@ -18,6 +18,7 @@ Accion modelo1 es
 		categoria: AN
 		correctas,fallidas,num: entero
 		A: arreglo[1...4] de entero 
+		Digitos = ("1","2","3","4","5","6","7","8","9")
 
 		Procedimiento cargarListaSec()
 			Nuevo(q); *q.car:= v 
