@@ -73,6 +73,7 @@ Accion modelo1 es
 							especial:= especial+1
 						Fsi 
 					Fsi 
+					p:= *p.prox
 				FM 
 
 				si longitud < 6 y (letra >= 1 y digito >= 1) entonces 
