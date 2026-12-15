@@ -16,7 +16,7 @@ Accion modelo1 es
 		sec: secuencia de caracteres 
 		v,p: caracter 
 		categoria: AN
-		correctas,fallidas,num: entero
+		correctas,fallidas,num,mayor: entero
 		A: arreglo[1...4] de entero 
 		Digitos = ("1","2","3","4","5","6","7","8","9")
 
@@ -62,8 +62,9 @@ Accion modelo1 es
 			Proceso 
 				longitud:= 0; especial:= 0; digito:= 0; letra:= 0
 				
-				longitud:= long(p)
+				longitud:= long(prim)
 
+				p:= prim
 				Mientras p <> nil hacer 
 					si (*p.car >= "A" y *p.car <= "Z") o (*p.car >= "a" y *p.car <= "z") entonces 
 						letra:= letra+1 
@@ -165,7 +166,7 @@ Accion modelo1 es
 
 	Proceso 
 		ARR(sec); AVZ(sec,v)
-		categoria:= ""; correctas:= 0; fallidas:= 0; num:= 0
+		categoria:= ""; correctas:= 0; fallidas:= 0; num:= 0; mayor:= 0
 		prim:= nil; primP:= nil 
 
 		Para i:= 1 hasta 4 hacer 
