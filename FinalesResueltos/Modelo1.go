@@ -183,11 +183,11 @@ Accion modelo1 es
 			si caracterRepetido(prim) entonces 
 				fallidas:= fallidas+1
 				eliminarListaSec(prim)
+			sino 
+				analizar()
+				crearNodo()
+				cargaOrdenada()
 			Fsi 
-
-			analizar()
-			crearNodo()
-			cargaOrdenada()
 		FM 
 		Cerrar(sec)
 
